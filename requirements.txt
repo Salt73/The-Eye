@@ -1,0 +1,16 @@
+# Core image & configuration
+Pillow>=10.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# Online Mode (Google Gemini Vision)
+google-genai>=1.0.0
+
+# Offline Mode — Multilingual OCR (Arabic, English & Latin scripts)
+easyocr>=1.7.1
+rapidocr-onnxruntime>=1.3.20
+
+# Offline Mode — Local Image Description (BLIP Captioning + DETR Object Counting)
+torch>=2.1.0
+transformers>=4.40.0
+timm>=0.9.16
