@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="#-the-twin-powers-of-the-eye">👁️ Powers</a> •
+  <a href="#-the-twin-powers-of-the-eye"> Powers</a> •
   <a href="#-online-vs-offline--how-the-eye-operates"> Online vs Offline</a> •
   <a href="#-one-click-installation-no-terminal-needed"> Quick Start</a> •
   <a href="#-how-to-operate-the-eye"> User Guide</a> •
