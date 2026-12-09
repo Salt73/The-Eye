@@ -142,7 +142,7 @@ Licensed under [CC BY-NC-SA 4.0](LICENSE) — free for personal, academic, and n
 ---
 
 <h3 align="center">👁️ Nothing Escapes THE EYE.</h3>
-<p align="center">Made with 👁️ and Python by <b>Mohammed Sultan</b></p>
+<p align="center">Made with Python by <b>Mohammed Sultan</b></p>
 <p align="center">
   <img src="https://forthebadge.com/images/badges/built-with-love.svg" alt="Built with Love">
   <img src="https://forthebadge.com/images/badges/powered-by-coffee.svg" alt="Powered by Coffee">
